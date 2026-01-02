@@ -1,6 +1,6 @@
 {
   "name": "@fernforestgames/mcp-server-godot-docs",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "MCP server to help agents search Godot engine documentation",
   "author": "Justin Spahr-Summers <justin@fernforestgames.com> (https://fernforestgames.com)",
   "license": "MIT",
